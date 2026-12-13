@@ -1,0 +1,1841 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071b15">
+  <meta name="description" content="Aprenda Gestão de Tráfego Pago, Dropshipping e Vendas de Infoprodutos com Edmilson Elias Zandamela. Aulas gravadas, acompanhamento e certificado por apenas 398 MT.">
+
+  <title>Curso de Tráfego Pago, Dropshipping e Vendas | Edmilson Elias</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #071b15;
+      --bg2: #0b241b;
+      --card: #102b21;
+      --card2: #153529;
+      --gold: #e9bd67;
+      --gold-light: #ffe2a0;
+      --white: #fff;
+      --muted: #b7c6bd;
+      --green: #21c77a;
+      --border: rgba(233,189,103,.2);
+      --radius: 20px;
+      --shadow: 0 20px 60px rgba(0,0,0,.28);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 80px;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--white);
+      font-family: "DM Sans", sans-serif;
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+
+    body::before,
+    body::after {
+      content: "";
+      position: fixed;
+      width: 420px;
+      height: 420px;
+      border-radius: 50%;
+      filter: blur(110px);
+      opacity: .13;
+      pointer-events: none;
+      z-index: -1;
+      animation: ambient 14s ease-in-out infinite alternate;
+    }
+
+    body::before {
+      background: #14b879;
+      top: 5%;
+      left: -180px;
+    }
+
+    body::after {
+      background: #c58c39;
+      bottom: 0;
+      right: -200px;
+      animation-delay: -7s;
+    }
+
+    @keyframes ambient {
+      from { transform: translate(0,0) scale(1); }
+      to { transform: translate(80px,-50px) scale(1.25); }
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img, video {
+      max-width: 100%;
+      display: block;
+    }
+
+    button {
+      font: inherit;
+    }
+
+    .container {
+      width: min(1160px, calc(100% - 40px));
+      margin: auto;
+    }
+
+    .section {
+      padding: 90px 0;
+      position: relative;
+    }
+
+    .section-heading {
+      max-width: 760px;
+      margin: 0 auto 48px;
+      text-align: center;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      color: var(--gold);
+      font-size: .76rem;
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 13px;
+    }
+
+    h1, h2, h3 {
+      line-height: 1.15;
+    }
+
+    h1, h2 {
+      font-family: "Playfair Display", serif;
+    }
+
+    h1 {
+      font-size: clamp(2.5rem, 6vw, 4.7rem);
+      letter-spacing: -1.5px;
+    }
+
+    h2 {
+      font-size: clamp(2rem, 4vw, 3.1rem);
+      margin-bottom: 16px;
+    }
+
+    h3 {
+      font-size: 1.2rem;
+    }
+
+    .section-heading p,
+    .muted {
+      color: var(--muted);
+    }
+
+    .gold {
+      color: var(--gold);
+    }
+
+    .gradient-text {
+      background: linear-gradient(100deg, #fff1c8, #e9bd67, #fff0c3);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    /* Barra de progresso */
+
+    #progress {
+      height: 4px;
+      width: 0;
+      position: fixed;
+      top: 0;
+      left: 0;
+      z-index: 9999;
+      background: linear-gradient(90deg, #b77c31, #ffe6a5, #d7a34e);
+      box-shadow: 0 0 15px #e9bd67, 0 0 30px #e9bd67;
+    }
+
+    /* Navegação */
+
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(7,27,21,.88);
+      backdrop-filter: blur(18px);
+      border-bottom: 1px solid rgba(255,255,255,.07);
+    }
+
+    .nav-inner {
+      min-height: 72px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand {
+      font-weight: 800;
+      font-size: 1.1rem;
+      letter-spacing: .5px;
+    }
+
+    .brand span {
+      color: var(--gold);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 25px;
+      color: var(--muted);
+      font-size: .9rem;
+    }
+
+    .nav-links a:hover {
+      color: var(--gold);
+    }
+
+    .nav-cta {
+      padding: 10px 18px;
+      border-radius: 30px;
+      background: var(--gold);
+      color: #172016;
+      font-weight: 800;
+      font-size: .85rem;
+    }
+
+    .menu-toggle {
+      display: none;
+      background: transparent;
+      color: white;
+      border: 0;
+      font-size: 1.7rem;
+      cursor: pointer;
+    }
+
+    /* Botões */
+
+    .btn {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+      padding: 16px 25px;
+      border-radius: 50px;
+      font-weight: 800;
+      text-align: center;
+      transition: .3s ease;
+      cursor: pointer;
+      border: 0;
+    }
+
+    .btn-primary {
+      color: #152016;
+      background: linear-gradient(135deg, #ffe6a5, #dca94e);
+      box-shadow: 0 10px 30px rgba(220,169,78,.2);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .btn-primary::before {
+      content: "";
+      position: absolute;
+      top: -100%;
+      left: -60%;
+      width: 45%;
+      height: 300%;
+      transform: rotate(25deg);
+      background: rgba(255,255,255,.5);
+      transition: .7s;
+    }
+
+    .btn-primary:hover::before {
+      left: 130%;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 15px 38px rgba(220,169,78,.35);
+    }
+
+    .btn-outline {
+      border: 1px solid var(--border);
+      color: var(--gold-light);
+      background: rgba(255,255,255,.03);
+    }
+
+    .btn-outline:hover {
+      background: rgba(233,189,103,.1);
+      transform: translateY(-3px);
+    }
+
+    .buy-pulse {
+      animation: buyPulse 2.2s infinite;
+    }
+
+    @keyframes buyPulse {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(233,189,103,.35); }
+      50% { box-shadow: 0 0 0 13px rgba(233,189,103,0); }
+    }
+
+    /* Hero */
+
+    .hero {
+      padding: 85px 0 75px;
+      overflow: hidden;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.05fr .95fr;
+      align-items: center;
+      gap: 55px;
+    }
+
+    .hero-copy p {
+      color: var(--muted);
+      font-size: 1.08rem;
+      margin: 23px 0;
+      max-width: 610px;
+    }
+
+    .hero-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 26px;
+    }
+
+    .tag {
+      padding: 8px 13px;
+      border-radius: 30px;
+      font-size: .76rem;
+      color: var(--gold-light);
+      border: 1px solid var(--border);
+      background: rgba(233,189,103,.06);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 13px;
+    }
+
+    .hero-note {
+      margin-top: 20px;
+      color: #9eafa5;
+      font-size: .8rem;
+    }
+
+    .hero-image-wrap {
+      position: relative;
+      max-width: 520px;
+      margin: auto;
+    }
+
+    .hero-image {
+      width: 100%;
+      border-radius: 28px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+      object-fit: cover;
+      aspect-ratio: 4 / 4.2;
+      background: var(--card);
+    }
+
+    .hero-image-wrap::before {
+      content: "";
+      position: absolute;
+      inset: -15px;
+      border: 1px solid rgba(233,189,103,.23);
+      border-radius: 36px;
+      z-index: -1;
+      transform: rotate(3deg);
+    }
+
+    .floating-label {
+      position: absolute;
+      bottom: 25px;
+      left: -25px;
+      padding: 15px 19px;
+      background: #142c21;
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      box-shadow: var(--shadow);
+    }
+
+    .floating-label strong {
+      display: block;
+      color: var(--gold);
+      font-size: 1.15rem;
+    }
+
+    .floating-label small {
+      color: var(--muted);
+    }
+
+    /* Faixa de benefícios */
+
+    .trust-strip {
+      border-top: 1px solid rgba(255,255,255,.07);
+      border-bottom: 1px solid rgba(255,255,255,.07);
+      background: rgba(255,255,255,.025);
+      padding: 23px 0;
+    }
+
+    .trust-grid {
+      display: grid;
+      grid-template-columns: repeat(4,1fr);
+      gap: 20px;
+      text-align: center;
+    }
+
+    .trust-item {
+      color: var(--muted);
+      font-size: .88rem;
+    }
+
+    .trust-item strong {
+      display: block;
+      color: var(--gold);
+      font-size: 1.15rem;
+      margin-bottom: 4px;
+    }
+
+    /* Cartões */
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 22px;
+    }
+
+    .card {
+      background: linear-gradient(145deg, rgba(21,53,41,.95), rgba(12,36,27,.95));
+      border: 1px solid rgba(233,189,103,.12);
+      border-radius: var(--radius);
+      padding: 27px;
+      transition: transform .35s, box-shadow .35s, border-color .35s;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      border-color: rgba(233,189,103,.55);
+      box-shadow: 0 22px 45px rgba(0,0,0,.25), 0 0 25px rgba(233,189,103,.07);
+    }
+
+    .card-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      display: grid;
+      place-items: center;
+      background: rgba(233,189,103,.12);
+      color: var(--gold);
+      font-size: 1.4rem;
+      margin-bottom: 18px;
+    }
+
+    .card p {
+      color: var(--muted);
+      margin-top: 10px;
+      font-size: .93rem;
+    }
+
+    /* Módulos */
+
+    .modules {
+      display: grid;
+      grid-template-columns: repeat(2,1fr);
+      gap: 23px;
+    }
+
+    .module-card {
+      padding: 0;
+    }
+
+    .module-cover {
+      width: 100%;
+      height: 225px;
+      object-fit: cover;
+      background: #173529;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .module-content {
+      padding: 25px;
+    }
+
+    .module-number {
+      color: var(--gold);
+      text-transform: uppercase;
+      font-size: .73rem;
+      font-weight: 800;
+      letter-spacing: 1.4px;
+    }
+
+    .module-content h3 {
+      margin: 7px 0 16px;
+    }
+
+    .lesson-list {
+      list-style: none;
+      display: grid;
+      gap: 9px;
+    }
+
+    .lesson-list li {
+      color: var(--muted);
+      font-size: .89rem;
+      display: flex;
+      gap: 10px;
+    }
+
+    .lesson-list li::before {
+      content: "✓";
+      color: var(--gold);
+      font-weight: 800;
+    }
+
+    /* Formador */
+
+    .instructor-grid {
+      display: grid;
+      grid-template-columns: .9fr 1.1fr;
+      gap: 55px;
+      align-items: center;
+    }
+
+    .instructor-main {
+      width: 100%;
+      aspect-ratio: 4 / 4.5;
+      object-fit: cover;
+      border-radius: 24px;
+      border: 1px solid var(--border);
+      background: var(--card);
+    }
+
+    .instructor-gallery {
+      display: grid;
+      grid-template-columns: repeat(4,1fr);
+      gap: 10px;
+      margin-top: 13px;
+    }
+
+    .instructor-gallery img {
+      width: 100%;
+      aspect-ratio: 1;
+      object-fit: cover;
+      border-radius: 12px;
+      border: 1px solid rgba(255,255,255,.1);
+      background: var(--card);
+    }
+
+    .instructor-copy p {
+      color: var(--muted);
+      margin: 16px 0;
+    }
+
+    .credentials {
+      display: grid;
+      gap: 13px;
+      margin-top: 25px;
+    }
+
+    .credential {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      color: #d8e3dc;
+    }
+
+    .credential span {
+      color: var(--gold);
+    }
+
+    /* Resultados */
+
+    .results-grid {
+      display: grid;
+      grid-template-columns: repeat(2,1fr);
+      gap: 22px;
+      align-items: start;
+    }
+
+    .result-video {
+      width: 100%;
+      max-height: 620px;
+      aspect-ratio: 9 / 16;
+      object-fit: cover;
+      border-radius: 20px;
+      background: #000;
+      border: 1px solid var(--border);
+    }
+
+    .result-photos {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 12px;
+      margin-top: 25px;
+    }
+
+    .result-photos img {
+      width: 100%;
+      border-radius: 14px;
+      aspect-ratio: 1;
+      object-fit: cover;
+      background: var(--card);
+      border: 1px solid var(--border);
+    }
+
+    /* Certificado */
+
+    .certificate-box {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 35px;
+      align-items: center;
+      padding: 35px;
+      border: 1px solid var(--border);
+      border-radius: 25px;
+      background: linear-gradient(130deg, #123326, #0b2119);
+    }
+
+    .certificate-preview {
+      border: 7px solid #d9ae5c;
+      padding: 24px;
+      min-height: 250px;
+      background: #f8f1dc;
+      color: #243326;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      outline: 1px solid #a57a36;
+      outline-offset: -14px;
+    }
+
+    .certificate-preview .cert-title {
+      font-family: "Playfair Display", serif;
+      font-size: 1.65rem;
+      color: #8b6529;
+      margin: 10px 0;
+    }
+
+    .certificate-preview p {
+      font-size: .8rem;
+    }
+
+    .certificate-copy p {
+      color: var(--muted);
+      margin: 14px 0;
+    }
+
+    /* Oferta */
+
+    .offer-section {
+      background: radial-gradient(ellipse at center, rgba(34,105,70,.22), transparent 65%);
+    }
+
+    .offer-card {
+      max-width: 700px;
+      margin: auto;
+      padding: 42px;
+      text-align: center;
+      border-radius: 28px;
+      border: 1px solid rgba(233,189,103,.45);
+      background: linear-gradient(145deg, #15382a, #0b2119);
+      box-shadow: 0 25px 70px rgba(0,0,0,.3);
+    }
+
+    .offer-label {
+      color: var(--gold);
+      font-size: .8rem;
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .old-price {
+      color: #aab6ae;
+      font-size: 1.15rem;
+      margin-top: 18px;
+    }
+
+    .old-price del {
+      color: #c8a0a0;
+      margin-right: 8px;
+    }
+
+    .discount {
+      display: inline-block;
+      background: rgba(255,93,93,.14);
+      color: #ffaaaa;
+      border: 1px solid rgba(255,93,93,.3);
+      padding: 5px 11px;
+      border-radius: 20px;
+      font-size: .75rem;
+      font-weight: 800;
+    }
+
+    .current-price {
+      font-family: "Playfair Display", serif;
+      font-size: clamp(4rem, 12vw, 6.2rem);
+      line-height: 1.15;
+      color: var(--gold-light);
+      font-weight: 800;
+      margin: 4px 0 10px;
+      text-shadow: 0 0 35px rgba(233,189,103,.17);
+    }
+
+    .price-caption {
+      color: var(--muted);
+      font-size: .9rem;
+    }
+
+    .offer-includes {
+      text-align: left;
+      max-width: 440px;
+      margin: 30px auto;
+      display: grid;
+      gap: 12px;
+    }
+
+    .offer-includes li {
+      list-style: none;
+      color: #e2ebe5;
+    }
+
+    .offer-includes li::before {
+      content: "✓";
+      color: var(--gold);
+      margin-right: 10px;
+      font-weight: 900;
+    }
+
+    .countdown-container {
+      margin: 28px auto;
+      padding: 17px;
+      background: rgba(0,0,0,.2);
+      border: 1px solid rgba(233,189,103,.18);
+      border-radius: 17px;
+      max-width: 400px;
+    }
+
+    .countdown-title {
+      color: var(--muted);
+      font-size: .78rem;
+      margin-bottom: 12px;
+    }
+
+    .countdown {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    .time-unit {
+      min-width: 65px;
+      padding: 10px;
+      border-radius: 10px;
+      background: rgba(255,255,255,.06);
+    }
+
+    .time-unit strong {
+      display: block;
+      font-size: 1.65rem;
+      color: var(--gold-light);
+      line-height: 1.2;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .time-unit span {
+      font-size: .67rem;
+      color: var(--muted);
+      text-transform: uppercase;
+    }
+
+    #countdownNote {
+      font-size: .75rem;
+      color: var(--muted);
+      margin-top: 10px;
+    }
+
+    .checkout-button {
+      width: 100%;
+      max-width: 430px;
+      margin: 0 auto;
+      font-size: 1rem;
+    }
+
+    .secure-note {
+      color: var(--muted);
+      font-size: .78rem;
+      margin-top: 16px;
+    }
+
+    /* FAQ */
+
+    .faq-list {
+      max-width: 820px;
+      margin: auto;
+      display: grid;
+      gap: 12px;
+    }
+
+    .faq-item {
+      border: 1px solid rgba(233,189,103,.16);
+      border-radius: 15px;
+      background: rgba(255,255,255,.035);
+      overflow: hidden;
+    }
+
+    .faq-question {
+      width: 100%;
+      border: 0;
+      background: transparent;
+      color: white;
+      padding: 20px;
+      display: flex;
+      justify-content: space-between;
+      gap: 15px;
+      text-align: left;
+      cursor: pointer;
+      font-weight: 700;
+    }
+
+    .faq-question span:last-child {
+      color: var(--gold);
+      font-size: 1.3rem;
+      transition: transform .25s;
+    }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height .35s ease;
+    }
+
+    .faq-answer p {
+      padding: 0 20px 20px;
+      color: var(--muted);
+      font-size: .92rem;
+    }
+
+    .faq-item.active .faq-answer {
+      max-height: 250px;
+    }
+
+    .faq-item.active .faq-question span:last-child {
+      transform: rotate(45deg);
+    }
+
+    /* CTA final */
+
+    .final-cta {
+      text-align: center;
+      padding: 65px 25px;
+      border-radius: 25px;
+      border: 1px solid var(--border);
+      background: linear-gradient(120deg, rgba(26,79,54,.7), rgba(17,45,33,.8));
+    }
+
+    .final-cta p {
+      color: var(--muted);
+      margin: 15px auto 25px;
+      max-width: 600px;
+    }
+
+    /* Footer */
+
+    footer {
+      padding: 35px 0;
+      border-top: 1px solid rgba(255,255,255,.08);
+      text-align: center;
+      color: #8fa198;
+      font-size: .82rem;
+    }
+
+    footer strong {
+      color: var(--gold);
+    }
+
+    /* WhatsApp flutuante */
+
+    .whatsapp-float {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: #20c878;
+      color: white;
+      font-size: 1.7rem;
+      box-shadow: 0 8px 25px rgba(0,0,0,.3);
+      z-index: 1000;
+      transition: .3s;
+    }
+
+    .whatsapp-float:hover {
+      transform: scale(1.1);
+    }
+
+    /* Animações de entrada */
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      filter: blur(4px);
+      transition: opacity .75s ease, transform .75s ease, filter .75s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+      filter: blur(0);
+    }
+
+    .stagger > * {
+      transition-delay: var(--delay, 0ms);
+    }
+
+    /* Responsividade */
+
+    @media (max-width: 900px) {
+      .hero-grid,
+      .instructor-grid,
+      .certificate-box {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-copy {
+        text-align: center;
+      }
+
+      .hero-copy p {
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .hero-tags,
+      .hero-actions {
+        justify-content: center;
+      }
+
+      .hero-image-wrap {
+        max-width: 440px;
+      }
+
+      .instructor-grid {
+        gap: 30px;
+      }
+
+      .instructor-media {
+        max-width: 500px;
+        margin: auto;
+      }
+    }
+
+    @media (max-width: 700px) {
+      .section {
+        padding: 65px 0;
+      }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 72px;
+        left: 0;
+        right: 0;
+        background: #0b2119;
+        padding: 22px;
+        flex-direction: column;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .nav-links.open {
+        display: flex;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      .nav-cta {
+        display: none;
+      }
+
+      .grid-3,
+      .modules,
+      .results-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .trust-grid {
+        grid-template-columns: repeat(2,1fr);
+      }
+
+      .offer-card {
+        padding: 28px 19px;
+      }
+
+      .floating-label {
+        left: -5px;
+      }
+
+      .certificate-box {
+        padding: 20px;
+      }
+
+      .instructor-gallery {
+        grid-template-columns: repeat(4,1fr);
+      }
+
+      .hero {
+        padding-top: 55px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+      }
+
+      .reveal {
+        opacity: 1;
+        transform: none;
+        filter: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div id="progress"></div>
+
+  <!-- NAVEGAÇÃO -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#inicio" class="brand">EDMILSON <span>ELIAS</span></a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#beneficios">Benefícios</a>
+        <a href="#conteudo">Conteúdo</a>
+        <a href="#formador">Formador</a>
+        <a href="#resultados">Resultados</a>
+        <a href="#oferta">Inscrição</a>
+      </nav>
+
+      <a href="#oferta" class="nav-cta">Inscrever-me</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+
+        <div class="hero-copy reveal">
+          <span class="eyebrow">FORMAÇÃO PRÁTICA • AULAS GRAVADAS</span>
+
+          <h1>
+            Aprenda a vender na internet e transforme
+            <span class="gradient-text">conhecimento em resultados.</span>
+          </h1>
+
+          <p>
+            Domine Gestão de Tráfego Pago, Dropshipping e Vendas de Infoprodutos.
+            Aprenda estratégias práticas para divulgar produtos, alcançar clientes
+            e construir oportunidades de negócio no digital.
+          </p>
+
+          <div class="hero-tags">
+            <span class="tag">Gestão de Tráfego Pago</span>
+            <span class="tag">Dropshipping COD</span>
+            <span class="tag">Infoprodutos</span>
+            <span class="tag">Acompanhamento</span>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#oferta" class="btn btn-primary buy-pulse">
+              QUERO COMEÇAR AGORA →
+            </a>
+            <a href="#conteudo" class="btn btn-outline">
+              Ver conteúdo do curso
+            </a>
+          </div>
+
+          <div class="hero-note">
+            ✓ Aulas gravadas &nbsp; ✓ Acompanhamento &nbsp; ✓ Certificado
+          </div>
+        </div>
+
+        <div class="hero-image-wrap reveal">
+          <img
+            src="Minha Graduação.png"
+            alt="Capa do curso de Gestão de Tráfego Pago e Vendas"
+            class="hero-image"
+            onerror="this.style.opacity='.2'; this.alt='Adicione a imagem capa-curso.jpg na pasta assets';"
+          >
+
+          <div class="floating-label">
+            <strong>398 MT</strong>
+            <small>Preço promocional</small>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- FAIXA DE INFORMAÇÕES -->
+    <section class="trust-strip">
+      <div class="container trust-grid">
+        <div class="trust-item">
+          <strong>06 Módulos</strong>
+          Conteúdo estruturado
+        </div>
+        <div class="trust-item">
+          <strong>Aulas Gravadas</strong>
+          Estude ao seu ritmo
+        </div>
+        <div class="trust-item">
+          <strong>Acompanhamento</strong>
+          Suporte durante a formação
+        </div>
+        <div class="trust-item">
+          <strong>Certificado</strong>
+          Após a conclusão
+        </div>
+      </div>
+    </section>
+
+    <!-- BENEFÍCIOS -->
+    <section class="section" id="beneficios">
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <span class="eyebrow">O QUE VAI APRENDER</span>
+          <h2>Desenvolva competências para o <span class="gold">mercado digital</span></h2>
+          <p>
+            Uma formação que reúne conhecimentos essenciais para quem pretende
+            começar ou evoluir no universo dos negócios online.
+          </p>
+        </div>
+
+        <div class="grid-3 stagger">
+          <article class="card reveal">
+            <div class="card-icon">📈</div>
+            <h3>Gestão de Tráfego Pago</h3>
+            <p>
+              Aprenda a estruturar campanhas no Facebook e Instagram Ads,
+              definir públicos e criar anúncios orientados para resultados.
+            </p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon">🛒</div>
+            <h3>Dropshipping COD</h3>
+            <p>
+              Conheça o funcionamento do Cash on Delivery, plataformas de vendas,
+              páginas e fornecedores.
+            </p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon">💻</div>
+            <h3>Venda de Infoprodutos</h3>
+            <p>
+              Descubra como estruturar produtos digitais e explorar oportunidades
+              de venda em diferentes mercados.
+            </p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon">🎯</div>
+            <h3>Estratégias de Anúncios</h3>
+            <p>
+              Entenda a estrutura das campanhas, conjuntos de anúncios,
+              criativos e segmentação de público.
+            </p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon">🧠</div>
+            <h3>Psicologia das Vendas</h3>
+            <p>
+              Aprenda a compreender emoções, objeções e estratégias que ajudam
+              a melhorar a comunicação comercial.
+            </p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon">🏆</div>
+            <h3>Certificado e Acompanhamento</h3>
+            <p>
+              Tenha acesso às aulas gravadas, acompanhamento e certificado
+              de conclusão da formação.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTEÚDO PROGRAMÁTICO -->
+    <section class="section" id="conteudo">
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <span class="eyebrow">PROGRAMA DA FORMAÇÃO</span>
+          <h2>O que está incluído no <span class="gold">curso?</span></h2>
+          <p>
+            Seis módulos organizados para levar-te dos fundamentos às estratégias
+            práticas de vendas e negócios digitais.
+          </p>
+        </div>
+
+        <div class="modules stagger">
+
+          <article class="card module-card reveal">
+            <img src="GESTÃO DE TRÁFEGO PAGO.jpg" alt="Módulo 1 - Gestão de Tráfego Pago" class="module-cover">
+            <div class="module-content">
+              <span class="module-number">Módulo 01</span>
+              <h3>Gestão de Tráfego Pago</h3>
+              <ul class="lesson-list">
+                <li>Fundamentos de Tráfego Pago</li>
+                <li>Acelerando Resultados</li>
+                <li>Mecânica dos Anúncios</li>
+                <li>Facebook e Instagram Ads</li>
+                <li>Estruturas de uma Campanha</li>
+                <li>Público-Alvo vs. Persona</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card module-card reveal">
+            <img src="GESTÃO DE TRÁFEGO PAGO.jpg" alt="Módulo 2 - Estruturação" class="module-cover">
+            <div class="module-content">
+              <span class="module-number">Módulo 02</span>
+              <h3>Estruturação de Campanhas</h3>
+              <ul class="lesson-list">
+                <li>Configuração de Conta de Anúncio</li>
+                <li>CBO vs. ABO (Na Prática)</li>
+                <li>Estruturas (1-1-1), (1-1-2), (1-3-1)</li>
+                <li>Anúncios de Tráfego</li>
+                <li>Captação de Leads com Formulários</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card module-card reveal">
+            <img src="CRIAÇÃO DE PAGINAS DE VENDAS.jpg" alt="Módulo 3 - Pixel e Páginas de Vendas" class="module-cover">
+            <div class="module-content">
+              <span class="module-number">Módulo 03</span>
+              <h3>Pixel & Páginas de Vendas</h3>
+              <ul class="lesson-list">
+                <li>Criação de Pixel</li>
+                <li>Criação de Páginas de Vendas</li>
+                <li>Pixel em Plataformas de Vendas</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card module-card reveal">
+            <img src="DROPSHIPPING.jpg" alt="Módulo 4 - Dropshipping" class="module-cover">
+            <div class="module-content">
+              <span class="module-number">Módulo 04</span>
+              <h3>Dropshipping (Cash on Delivery)</h3>
+              <ul class="lesson-list">
+                <li>Introdução ao Dropshipping</li>
+                <li>Criação de Páginas de Vendas</li>
+                <li>Plataformas de Vendas</li>
+                <li>Fornecedores</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card module-card reveal">
+            <img src="VENDA DE INFOPRODUTOS.jpg" alt="Módulo 5 - Vendas de Infoprodutos" class="module-cover">
+            <div class="module-content">
+              <span class="module-number">Bónus 01 • Módulo 05</span>
+              <h3>Vendas de Infoprodutos</h3>
+              <ul class="lesson-list">
+                <li>Introdução ao mercado de infoprodutos</li>
+                <li>Cadastro de Produtos</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card module-card reveal">
+            <img src="MARKETING DIGITAL.jpg" alt="Módulo 6 - Psicologia das Vendas" class="module-cover">
+            <div class="module-content">
+              <span class="module-number">Bónus 02 • Módulo 06</span>
+              <h3>A Psicologia das Vendas</h3>
+              <ul class="lesson-list">
+                <li>Introdução à Psicologia das Vendas</li>
+                <li>Estratégias de Vendas</li>
+                <li>Emoções e Vendas</li>
+              </ul>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- FORMADOR -->
+    <section class="section" id="formador">
+      <div class="container instructor-grid">
+
+        <div class="instructor-media reveal">
+          <img
+            src="EDD.jpeg"
+            alt="Edmilson Elias Zandamela"
+            class="instructor-main"
+          >
+
+          <div class="instructor-gallery">
+            <img src="PERFIL.png" alt="Edmilson Elias - fotografia 2">
+            <img src="Hwang.jpg" alt="Edmilson Elias - fotografia 3">
+            <img src="fala.jpg" alt="Edmilson Elias - fotografia 4">
+            <img src="Tres.jpeg" alt="Edmilson Elias - fotografia 5">
+            <img src="Canudo.jpg" alt="Edmilson Elias - fotografia 6">
+            <img src="ult.jpg" alt="Edmilson Elias - fotografia 7">
+          </div>
+        </div>
+
+        <div class="instructor-copy reveal">
+          <span class="eyebrow">CONHEÇA O FORMADOR</span>
+          <h2>Edmilson Elias <span class="gold">Zandamela</span></h2>
+
+          <p>
+            Licenciado em Engenharia Informática pela Universidade Eduardo Mondlane (UEM),
+            com competências e experiência em áreas ligadas à tecnologia,
+            comunicação visual e negócios digitais.
+          </p>
+
+          <p>
+            Atua no desenvolvimento de soluções digitais, criação de plataformas,
+            gestão de anúncios, design gráfico e exploração de modelos de negócio
+            online em diferentes mercados.
+          </p>
+
+          <div class="credentials">
+            <div class="credential">
+              <span>✦</span>
+              <div>Licenciado em Engenharia Informática pela UEM.</div>
+            </div>
+            <div class="credential">
+              <span>✦</span>
+              <div>Competências em Design Gráfico e Gestão de Anúncios.</div>
+            </div>
+            <div class="credential">
+              <span>✦</span>
+              <div>Experiência com desenvolvimento de sites, aplicativos e sistemas.</div>
+            </div>
+            <div class="credential">
+              <span>✦</span>
+              <div>Atuação em Dropshipping, Shopify e vendas de infoprodutos.</div>
+            </div>
+          </div>
+
+          <a href="#oferta" class="btn btn-primary" style="margin-top:28px;">
+            APRENDER COM EDMILSON →
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- RESULTADOS -->
+    <section class="section" id="resultados">
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <span class="eyebrow">EXPERIÊNCIA NA PRÁTICA</span>
+          <h2>Veja alguns <span class="gold">resultados e demonstrações</span></h2>
+          <p>
+            Conheça exemplos de resultados e materiais apresentados pelo formador.
+            Os resultados podem variar conforme o produto, orçamento, mercado e execução.
+          </p>
+        </div>
+
+        <div class="results-grid stagger">
+          <div class="reveal">
+            <video class="result-video" controls playsinline preload="metadata" poster="assets/video-poster-1.jpg">
+              <source src="Amoatra23.mp4" type="video/mp4">
+              O teu navegador não suporta vídeo.
+            </video>
+          </div>
+
+          <div class="reveal">
+            <video class="result-video" controls playsinline preload="metadata" poster="assets/video-poster-2.jpg">
+              <source src="YU.mp4" type="video/mp4">
+              O teu navegador não suporta vídeo.
+            </video>
+          </div>
+        </div>
+
+        <div class="result-photos stagger">
+          <img class="reveal" src="Txap.jpeg" alt="Imagem de resultado 1">
+          <img class="reveal" src="anu.jpeg" alt="Imagem de resultado 2">
+          <img class="reveal" src="Dina.jpeg" alt="Imagem de resultado 3">
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CERTIFICADO -->
+    <section class="section">
+      <div class="container">
+
+        <div class="certificate-box reveal">
+          <div class="certificate-preview">
+            <div style="font-size:1.5rem;color:#a57a36;">✦ ✦ ✦</div>
+            <div class="cert-title">Certificado</div>
+            <p>DE CONCLUSÃO DA FORMAÇÃO</p>
+            <p style="margin:14px 0;">Gestão de Tráfego Pago, Dropshipping e Vendas</p>
+            <div style="border-top:1px solid #bda36c;width:65%;margin:12px auto;"></div>
+            <p style="font-weight:bold;">EDMILSON ELIAS ZANDAMELA</p>
+          </div>
+
+          <div class="certificate-copy">
+            <span class="eyebrow">VALORIZA A TUA APRENDIZAGEM</span>
+            <h2>Receba o seu <span class="gold">certificado</span></h2>
+            <p>
+              Ao concluir a formação, terá direito a um certificado de conclusão,
+              como reconhecimento da sua participação e aprendizagem.
+            </p>
+            <p>
+              Uma oportunidade para valorizar o seu percurso e acrescentar
+              uma nova formação ao seu desenvolvimento profissional.
+            </p>
+            <a href="#oferta" class="btn btn-outline">QUERO PARTICIPAR</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- OFERTA -->
+    <section class="section offer-section" id="oferta">
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <span class="eyebrow">CONDIÇÃO PROMOCIONAL</span>
+          <h2>O próximo passo para o teu <span class="gold">crescimento digital</span></h2>
+          <p>
+            Tenha acesso aos seis módulos, aulas gravadas, acompanhamento
+            e certificado de conclusão.
+          </p>
+        </div>
+
+        <div class="offer-card reveal">
+          <div class="offer-label">ACESSO À FORMAÇÃO COMPLETA</div>
+
+          <div class="old-price">
+            De <del>700 MT</del>
+            <span class="discount">43% DE DESCONTO</span>
+          </div>
+
+          <div class="current-price">398 MT</div>
+          <div class="price-caption">Pagamento único • Moçambique</div>
+
+          <ul class="offer-includes">
+            <li>Acesso aos 6 módulos da formação</li>
+            <li>Aulas gravadas para estudar ao seu ritmo</li>
+            <li>Conteúdo sobre tráfego pago e anúncios</li>
+            <li>Formação em Dropshipping COD</li>
+            <li>Vendas de Infoprodutos</li>
+            <li>Acompanhamento</li>
+            <li>Certificado de conclusão</li>
+          </ul>
+
+          <div class="countdown-container">
+            <div class="countdown-title">Tempo restante desta contagem</div>
+
+            <div class="countdown">
+              <div class="time-unit">
+                <strong id="hours">24</strong>
+                <span>Horas</span>
+              </div>
+              <div class="time-unit">
+                <strong id="minutes">00</strong>
+                <span>Minutos</span>
+              </div>
+              <div class="time-unit">
+                <strong id="seconds">00</strong>
+                <span>Segundos</span>
+              </div>
+            </div>
+
+            <p id="countdownNote">
+              A contagem começa quando visita esta página.
+            </p>
+          </div>
+
+          <a
+            href="https://compraqui.co.mz/#pay-9317318ac2"
+            class="btn btn-primary checkout-button buy-pulse"
+            id="buyButton"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            QUERO GARANTIR A MINHA VAGA →
+          </a>
+
+          <p class="secure-note">
+            🔒 Será encaminhado para a página de pagamento da Compraqui.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <span class="eyebrow">DÚVIDAS FREQUENTES</span>
+          <h2>Perguntas <span class="gold">frequentes</span></h2>
+          <p>Esclareça as principais dúvidas antes de fazer a sua inscrição.</p>
+        </div>
+
+        <div class="faq-list">
+
+          <div class="faq-item reveal">
+            <button class="faq-question">
+              <span>Como funciona o curso?</span>
+              <span>+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                O curso é composto por aulas gravadas, organizadas em módulos.
+                Poderá acompanhar o conteúdo ao seu ritmo e contar com acompanhamento.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button class="faq-question">
+              <span>Preciso ter experiência em anúncios?</span>
+              <span>+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Não é necessário ter experiência prévia. A formação começa
+                pelos fundamentos e avança para conteúdos mais práticos.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button class="faq-question">
+              <span>O curso é presencial ou online?</span>
+              <span>+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                A formação é online, através de aulas gravadas.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button class="faq-question">
+              <span>Vou receber um certificado?</span>
+              <span>+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Sim. A formação inclui certificado de conclusão, de acordo
+                com as condições de conclusão do curso.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button class="faq-question">
+              <span>Qual é o preço da formação?</span>
+              <span>+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                O preço promocional apresentado nesta página é de 398 MT,
+                em vez do preço anterior de 700 MT.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button class="faq-question">
+              <span>Como faço a inscrição?</span>
+              <span>+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Clique no botão de inscrição, será encaminhado para o checkout
+                da Compraqui e poderá seguir as instruções de pagamento.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="section">
+      <div class="container">
+        <div class="final-cta reveal">
+          <span class="eyebrow">A TUA OPORTUNIDADE COMEÇA AQUI</span>
+          <h2>Invista em conhecimento. <span class="gold">Construa novas possibilidades.</span></h2>
+          <p>
+            Aprenda competências digitais que poderá aplicar nos seus próprios
+            projetos ou explorar como oportunidades profissionais.
+          </p>
+          <a href="https://compraqui.co.mz/#pay-9317318ac2"
+             class="btn btn-primary buy-pulse"
+             target="_blank"
+             rel="noopener noreferrer">
+            INSCREVER-ME POR 398 MT →
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer>
+    <div class="container">
+      <p><strong>EDMILSON ELIAS ZANDAMELA</strong></p>
+      <p>Formação em Gestão de Tráfego Pago, Dropshipping e Vendas de Infoprodutos.</p>
+      <p style="margin-top:12px;">© <span id="year"></span> Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP FLUTUANTE -->
+  <a
+    class="whatsapp-float"
+    href="https://wa.me/258847648786?text=Olá%20Edmilson!%20Tenho%20interesse%20na%20formação."
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Contactar pelo WhatsApp"
+    title="Fale connosco pelo WhatsApp"
+  >✆</a>
+
+  <script>
+    /* ==========================================
+       MENU MOBILE
+    ========================================== */
+
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    menuToggle.addEventListener("click", () => {
+      navLinks.classList.toggle("open");
+      menuToggle.textContent = navLinks.classList.contains("open") ? "×" : "☰";
+    });
+
+    document.querySelectorAll(".nav-links a").forEach(link => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("open");
+        menuToggle.textContent = "☰";
+      });
+    });
+
+
+    /* ==========================================
+       SCROLL PROGRESS
+    ========================================== */
+
+    const progressBar = document.getElementById("progress");
+
+    function updateProgress() {
+      const scrollTop = window.scrollY;
+      const scrollHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const progress = scrollHeight > 0 ? (scrollTop / scrollHeight) * 100 : 0;
+
+      progressBar.style.width = progress + "%";
+    }
+
+    window.addEventListener("scroll", updateProgress, { passive: true });
+    updateProgress();
+
+
+    /* ==========================================
+       SMOOTH REVEAL
+    ========================================== */
+
+    const revealElements = document.querySelectorAll(".reveal");
+
+    if ("IntersectionObserver" in window) {
+      const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      }, {
+        threshold: 0.12,
+        rootMargin: "0px 0px -35px 0px"
+      });
+
+      revealElements.forEach(element => revealObserver.observe(element));
+    } else {
+      revealElements.forEach(element => element.classList.add("visible"));
+    }
+
+
+    /* ==========================================
+       STAGGER ANIMATION
+    ========================================== */
+
+    document.querySelectorAll(".stagger").forEach(group => {
+      Array.from(group.children).forEach((item, index) => {
+        item.style.setProperty("--delay", `${index * 110}ms`);
+      });
+    });
+
+
+    /* ==========================================
+       FAQ ACCORDION
+    ========================================== */
+
+    document.querySelectorAll(".faq-question").forEach(button => {
+      button.addEventListener("click", () => {
+        const currentItem = button.closest(".faq-item");
+        const isActive = currentItem.classList.contains("active");
+
+        document.querySelectorAll(".faq-item").forEach(item => {
+          item.classList.remove("active");
+        });
+
+        if (!isActive) {
+          currentItem.classList.add("active");
+        }
+      });
+    });
+
+
+    /* ==========================================
+       CONTADOR DE 24 HORAS
+       - Inicia na primeira visita.
+       - Continua após recarregar a página.
+       - Não reinicia enquanto o prazo guardado existir.
+       - É individual por navegador/dispositivo.
+    ========================================== */
+
+    const COUNTDOWN_KEY = "edmilson_offer_deadline_v1";
+    const COUNTDOWN_DURATION = 24 * 60 * 60 * 1000;
+
+    const hoursElement = document.getElementById("hours");
+    const minutesElement = document.getElementById("minutes");
+    const secondsElement = document.getElementById("seconds");
+    const countdownNote = document.getElementById("countdownNote");
+    const buyButton = document.getElementById("buyButton");
+
+    let deadline;
+
+    try {
+      const savedDeadline = localStorage.getItem(COUNTDOWN_KEY);
+
+      if (savedDeadline && Number.isFinite(Number(savedDeadline))) {
+        deadline = Number(savedDeadline);
+      } else {
+        deadline = Date.now() + COUNTDOWN_DURATION;
+        localStorage.setItem(COUNTDOWN_KEY, String(deadline));
+      }
+    } catch (error) {
+      // Se o navegador bloquear armazenamento, o contador funciona nesta visita.
+      deadline = Date.now() + COUNTDOWN_DURATION;
+    }
+
+    function updateCountdown() {
+      const remaining = deadline - Date.now();
+
+      if (remaining <= 0) {
+        hoursElement.textContent = "00";
+        minutesElement.textContent = "00";
+        secondsElement.textContent = "00";
+
+        countdownNote.textContent =
+          "Esta contagem terminou. Contacte-nos para confirmar a disponibilidade da oferta.";
+
+        return;
+      }
+
+      const hours = Math.floor(remaining / (1000 * 60 * 60));
+      const minutes = Math.floor((remaining % (1000 * 60 * 60)) / (1000 * 60));
+      const seconds = Math.floor((remaining % (1000 * 60)) / 1000);
+
+      hoursElement.textContent = String(hours).padStart(2, "0");
+      minutesElement.textContent = String(minutes).padStart(2, "0");
+      secondsElement.textContent = String(seconds).padStart(2, "0");
+    }
+
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+
+
+    /* ==========================================
+       ANO AUTOMÁTICO
+    ========================================== */
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+
+    /* ==========================================
+       PAUSAR VÍDEOS QUE NÃO ESTÃO VISÍVEIS
+    ========================================== */
+
+    const videos = document.querySelectorAll("video");
+
+    if ("IntersectionObserver" in window) {
+      const videoObserver = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          const video = entry.target;
+
+          if (!entry.isIntersecting && !video.paused) {
+            video.pause();
+          }
+        });
+      }, { threshold: 0.15 });
+
+      videos.forEach(video => videoObserver.observe(video));
+    }
+
+  </script>
+
+</body>
+</html>
